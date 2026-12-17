@@ -50,6 +50,7 @@
 - [Mixamo](https://www.mixamo.com) - Adobe's free web service for auto-rigging and animating 3D character models.
 - [VRM Specification](https://vrm.dev) - Open standard format for 3D humanoid avatar models used across VTuber apps.
 - [VRoid Hub](https://hub.vroid.com) - Platform for uploading, sharing, and downloading VRM avatar models.
+- [Doodraw PNGtuber Maker](https://doodraw.com/pngtuber-maker/) - Free browser tool for drawing a PNGTuber avatar's idle, talking and blink states, exported as transparent APNG, GIF or a sprite sheet for veadotube mini and PNGTuber Plus; no account or watermark.
 
 ## Asset Marketplaces
 
