@@ -50,6 +50,7 @@
 - [Mixamo](https://www.mixamo.com) - Adobe's free web service for auto-rigging and animating 3D character models.
 - [VRM Specification](https://vrm.dev) - Open standard format for 3D humanoid avatar models used across VTuber apps.
 - [VRoid Hub](https://hub.vroid.com) - Platform for uploading, sharing, and downloading VRM avatar models.
+- [Free Eye Maker for Avatars](https://tanglement.ai/free-eye-maker-for-avatars/?utm_source=awesome-vtuber) - Free browser-based eye texture maker: six colors and three pupil sizes, saved as a 1024 px PNG for VRoid and VRChat avatars.
 
 ## Asset Marketplaces
 
